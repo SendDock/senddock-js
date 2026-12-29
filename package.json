@@ -46,7 +46,7 @@
   "devDependencies": {
     "@types/node": "^26.2.0",
     "tsup": "^8.3.5",
-    "typescript": "^5.7.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },
   "publishConfig": {
